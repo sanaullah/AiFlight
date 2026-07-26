@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / editors
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+.scratch/
+.artifacts/
+.tmp/
+
+# CommandBox / Node install artifacts (if present while developing the module)
+box_modules/
+node_modules/
+
+# Module-owned SQLite store (directory kept via .db/.gitignore)
+.db/*
+!.db/.gitignore
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Test / coverage artifacts
+tests/results/
+tests/reports/
+coverage/
+.testbox/
+test-harness/.engine/
+test-harness/logs/
+test-harness/modules/
+test-harness/.env
